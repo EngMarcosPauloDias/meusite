@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Engenharia Industrial | Qualidade, Automação e Projetos | Marcos Paulo Dias LTDA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#ffffff;
+  --text:#202124;
+  --sub:#5f6368;
+  --accent:#1a73e8;
+  --accent-hover:#1558c0;
+  --card:#f8f9fa;
+}
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* CONTAINER */
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:0 20px;
+}
+
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  background:white;
+  border-bottom:1px solid #e0e0e0;
+  z-index:1000;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 0;
+}
+
+nav h1{
+  font-size:18px;
+  font-weight:500;
+}
+
+nav a{
+  text-decoration:none;
+  color:var(--sub);
+  margin-left:20px;
+  font-size:14px;
+  transition:0.2s;
+}
+
+nav a:hover{
+  color:var(--text);
+}
+
+/* HERO */
+.hero{
+  padding:120px 0 80px;
+  text-align:center;
+}
+
+.hero h2{
+  font-size:48px;
+  font-weight:500;
+  letter-spacing:-0.5px;
+}
+
+.hero span{
+  color:var(--accent);
+}
+
+.hero p{
+  margin-top:16px;
+  color:var(--sub);
+  font-size:18px;
+}
+
+/* BOTÃO */
+.btn{
+  margin-top:32px;
+  display:inline-block;
+  padding:12px 24px;
+  background:var(--accent);
+  color:white;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:14px;
+  transition:0.2s ease;
+}
+
+.btn:hover{
+  background:var(--accent-hover);
+  transform:translateY(-1px);
+}
+
+/* SEÇÕES */
+.section{
+  padding:90px 0;
+  animation: fadeIn 0.8s ease;
+}
+
+.section h2{
+  font-size:28px;
+  font-weight:500;
+  text-align:center;
+}
+
+.section p{
+  text-align:center;
+  color:var(--sub);
+  margin-top:10px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+  margin-top:50px;
+}
+
+/* CARD */
+.card{
+  background:var(--card);
+  padding:28px;
+  border-radius:12px;
+  transition:all 0.25s ease;
+  border:1px solid #ececec;
+}
+
+.card:hover{
+  box-shadow:0 8px 20px rgba(0,0,0,0.06);
+  transform:translateY(-4px);
+}
+
+/* CONTATO */
+.contact p{
+  margin-top:8px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25D366;
+  padding:14px;
+  border-radius:50%;
+  box-shadow:0 6px 16px rgba(0,0,0,0.2);
+  transition:0.2s;
+}
+
+.whatsapp:hover{
+  transform:scale(1.1);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:40px;
+  color:var(--sub);
+  font-size:14px;
+}
+
+/* ANIMAÇÃO */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(15px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+  .hero h2{
+    font-size:34px;
+  }
+
+  nav{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <h1>Marcos Paulo Dias LTDA</h1>
+      <div>
+        <a href="#servicos">Serviços</a>
+        <a href="#empresa">Empresa</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h2><span>Engenharia</span> que gera resultado</h2>
+    <p>Especialistas em qualidade industrial, automação e melhoria de processos com foco em eficiência e redução de custos.</p>
+    <a href="#contato" class="btn">Fale conosco</a>
+  </div>
+</section>
+
+<section id="servicos" class="section">
+  <div class="container">
+    <h2>Serviços</h2>
+    <p>Atuação técnica com foco em resultado</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Engenharia Elétrica</h3>
+        <p>Projetos, inspeções e diagnósticos industriais.</p>
+      </div>
+
+      <div class="card">
+        <h3>Engenharia Mecânica</h3>
+        <p>Análises técnicas e desenvolvimento estrutural.</p>
+      </div>
+
+      <div class="card">
+        <h3>Automação</h3>
+        <p>Eficiência operacional e controle de processos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="empresa" class="section">
+  <div class="container">
+    <h2>Empresa</h2>
+    <p>
+      A Marcos Paulo Dias LTDA atua com engenharia industrial focada em performance,
+      confiabilidade e redução de falhas.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Diferenciais</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Foco em Resultado</h3>
+        <p>Projetos orientados à redução de falhas e ganhos reais de performance.</p>
+      </div>
+
+      <div class="card">
+        <h3>Experiência em Qualidade</h3>
+        <p>Atuação em qualificação de fornecedores e controle de processos.</p>
+      </div>
+
+      <div class="card">
+        <h3>Soluções Personalizadas</h3>
+        <p>Cada projeto é adaptado à realidade do cliente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="section contact">
+  <div class="container">
+    <h2>Contato</h2>
+    <p>Entre em contato e vamos conversar sobre seu projeto.</p>
+
+    <p><strong>Email:</strong> projetompd@gmail.com</p>
+    <p><strong>Telefone:</strong> (41) 92001-7925</p>
+
+    <a href="https://wa.me/41920017925" class="btn">Chamar no WhatsApp</a>
+  </div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/41920017925" target="_blank" aria-label="WhatsApp">
+  <svg width="24" height="24" fill="white" viewBox="0 0 24 24">
+    <path d="M20.52 3.48A11.78 11.78 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.15 1.6 5.95L0 24l6.21-1.63A11.96 11.96 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.19-1.24-6.2-3.48-8.52z"/>
+  </svg>
+</a>
+
+<footer>
+  <p><strong>Marcos Paulo Dias LTDA</strong></p>
+  <p>Soluções em Engenharia Industrial</p>
+  <p>© 2026 Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
